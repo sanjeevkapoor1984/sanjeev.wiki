@@ -41,6 +41,21 @@ B. “An enhanced genetic algorithm with a new crossover operator for the travel
 
 8.	Resources links to video lectures:
 https://www.youtube.com/watch?v=9zfeTw-uFCw https://www.youtube.com/watch?v=XP8R0yzAbdo 
+References:
+Genetic Programming FAQ, 2002. http://www.cs.ucl.ac.uk/research/genprog/gp2faq/gp2faq.html
+Akbarzadeh, M.R., Kumbla, K., Tunstel, E., Jarnshidi, M., “Soft Comuting for Autonomous Robotic Systems”, Computers and Electrivcal Engineering, 2002: 26, pp. 5-32.
+
+Howley, B., “Genetic Programming of Near-Minimum-Time Spacecraft Attitude Maneuvers”, Proceedings of Genetic Programming 1996, Koza, J.R. et al. (Eds), MIT Press, 1996, pp. 98-109.
+
+Koza, J., “Genetic Programming as a Means for Programming Computers by Natural Selection“, 1994.
+Poli, R., “Genetic Programming for Image Analysis”, Proceedings of Genetic Programming 1996, Koza, J.R. et al. (Eds), MIT Press, 1996, pp. 363-368.
+
+Poli, R., “Parallel Distributed Genetic Programming”, Technical report, The University of Birmingham, School of Computer Science, 1996.
+
+Pujol, J.C.F., Poli, R., “Efficient Evolution of Asymetric Recurrent Neural Networks Using a Two-dimensional Representation”, 1997.
+Thompson, A., “Artificial Evolution in the Physical World”, Evolutionary Robotics: From Intelligent Robots to Artificial Life, Gomi, T. (Ed.), AAI Books, 1997, pp. 101-125.
+
+Zhang, B.T., Mühlenbein, H.,  “Genetic Programming of Minimal Neural Nets Using Occam’s Razor”, Proc. Of 5th Int. Conf. On Genetic Algorithms, 1993, pp. 342-349.
 
 
 
