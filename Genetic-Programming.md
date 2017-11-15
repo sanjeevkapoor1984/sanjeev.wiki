@@ -1,12 +1,12 @@
 # Welcome to the sanjeev wiki!
-1.	Abstract
+1.	Abstract:
 Genetic programming is the requirement of today where we have large amount of data but don’t know how to design our problem so as to find the best solution. Genetic programming helps in this direction by enabling automatically generating solutions or doing programming. It is based on evolutionary approach where with some random inputs genetic programming tries to evolve better and better results in successive steps.
-2.	Introduction 
+2.	Introduction: 
 Usually we do program by keeping in mind what has to be done and we try to solve the problem. The problem is solved using certain sequence of steps in certain programming language. These instructions also have sequential dependencies as well. Let us take example of brute force search if we have to search a password of 10 digit alphanumeric combination then we need to billions of trial to find the match. But genetic programming helps us to find best match (Not exactly always) to an approximation level by just giving some random input of password. It is based on the survival of fittest approach having underlying concept of Darwinian Theory. Similarly in machine learning we have various machine learning models to work on and but we need to consider various hyper parameters. Which model would best serve for our problem could be found by using the approach of machine learning.   In genetic programming the computer programs are programmed as genes and further modified using genetic programming.
 3.	History:
 Initially the concept of genetic programming was used in Finite state automation by Lawrence J.Fogel in 1964. After sometime it started being used in the area of machine learning where it was employed in learning classifier systems.  Later in 1981 tree structured rules were defined to solve the classification problems. Here the genetic program consists of genes and functions. Genes usually becomes leaf nodes of tree and functions works as operators to manipulate the leaf nodes. In 1985 the work of genetic programming was applied in search problems for optimized results by John R.Koza. Now a day almost every problem can solve using the genetic programming provided we have sufficient data with random population.
 
-4.	Algorithm with mathematical notations and diagrams 
+**4.	Algorithm with mathematical notations and diagrams:** 
 To evolve the solution out of genetic programming main components of any implementation are
 a.	Population: Initial subset of the whole search space i.e. random population is selected. While selecting the initial population it should be sufficient in number and should possess the following properties.
 i)	Heredity
